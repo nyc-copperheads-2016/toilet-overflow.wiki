@@ -1,2 +1,2 @@
-# For reference on some Stack Overflow functionality
+### For reference on some Stack Overflow functionality
 http://stackoverflow.com/tour
