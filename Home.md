@@ -2,3 +2,6 @@
 http://stackoverflow.com/help
 
 http://stackoverflow.com/tour
+
+Questions with Most Votes
+http://stackoverflow.com/questions?sort=votes
