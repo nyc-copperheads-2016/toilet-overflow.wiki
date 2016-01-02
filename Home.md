@@ -4,4 +4,7 @@ http://stackoverflow.com/help
 http://stackoverflow.com/tour
 
 Questions with Most Votes
+
 http://stackoverflow.com/questions?sort=votes
+
+(Link to Polymorphic Assoc. video (explains migrations/models/controllers/views setups!))[https://cloud.openmailbox.org/index.php/s/SoHqeaBsw8izDON]
