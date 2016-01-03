@@ -8,3 +8,5 @@ http://stackoverflow.com/tour
 ### Misc Links
 
 [Polymorphic Assoc. video (explains migrations/models/controllers/views setups!)](https://cloud.openmailbox.org/index.php/s/SoHqeaBsw8izDON)
+
+[Stack Overflow Challenge Instructions](https://github.com/nyc-copperheads-2016/overflow-challenge)
